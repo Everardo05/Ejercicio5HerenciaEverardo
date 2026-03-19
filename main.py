@@ -1,8 +1,17 @@
 from clases.herencia2.circulo import Circulo
 from clases.herencia2.rectangulo import Rectangulo
 from clases.herencia2.triangulo import Triangulo
+from clases.herencia1.figura import Figura 
 
 def main():
+    fig=Figura("Cuadrado")
+    print()
+    print("*********")
+    print(fig)
+    fig.Dibujar()
+    fig.EstablecerColor()
+    fig.ObtenerColor()
+    
     cir = Circulo("Circulo", "20 cm")
     print()
     print("*********")
